@@ -1,0 +1,23 @@
+loading app /opt/sdn-controller/apps/proposed.py
+loading app ryu.controller.ofp_handler
+instantiating app /opt/sdn-controller/apps/proposed.py of FastFailoverProposed
+instantiating app ryu.controller.ofp_handler of OFPHandler
+METRIC switch_connected t=1796075677.025228 dpid=3
+METRIC switch_connected t=1796075677.027011 dpid=4
+METRIC switch_connected t=1796075677.058915 dpid=1
+METRIC switch_connected t=1796075677.282828 dpid=2
+METRIC ff_state t=1796075677.284791 reason=initial dpid=1 nexthops=03:3/4,04:3/4
+METRIC ff_state t=1796075677.287389 reason=initial dpid=2 nexthops=01:2/1,02:2/1,03:2/1,04:2/1
+METRIC ff_state t=1796075677.290193 reason=initial dpid=3 nexthops=01:1/2,02:1/2,03:2/1,04:2/1
+METRIC ff_state t=1796075677.292011 reason=initial dpid=4 nexthops=01:3/4,02:3/4
+METRIC ff_install t=1796075677.292157 reason=initial changed=64 calc_ms=9.133
+METRIC install_done t=1796075677.292238 tag=initial dpid=1 ms=9.260
+METRIC install_done t=1796075677.292606 tag=initial dpid=2 ms=9.620
+METRIC install_done t=1796075677.294069 tag=initial dpid=3 ms=11.088
+METRIC install_done t=1796075677.294253 tag=initial dpid=4 ms=11.273
+METRIC overhead t=1796075680.855454 packet_in=0 packet_in_arp=0 packet_out=0 flow_mod=52 group_mod=28 port_status=0
+METRIC overhead t=1796075685.860540 packet_in=0 packet_in_arp=0 packet_out=0 flow_mod=52 group_mod=28 port_status=0
+METRIC overhead t=1796075690.864665 packet_in=0 packet_in_arp=0 packet_out=0 flow_mod=52 group_mod=28 port_status=0
+METRIC overhead t=1796075695.869192 packet_in=0 packet_in_arp=0 packet_out=0 flow_mod=52 group_mod=28 port_status=0
+METRIC overhead t=1796075700.874048 packet_in=0 packet_in_arp=0 packet_out=0 flow_mod=52 group_mod=28 port_status=0
+METRIC overhead t=1796075705.879625 packet_in=0 packet_in_arp=0 packet_out=0 flow_mod=52 group_mod=28 port_status=0

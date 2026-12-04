@@ -1,0 +1,8 @@
+OVS1 eth3: qdisc tbf 8001: root refcnt 2 rate 100Mbit burst 4Kb lat 50ms 
+OVS3 eth1: qdisc tbf 8002: root refcnt 2 rate 100Mbit burst 4Kb lat 50ms 
+OVS3 eth2: qdisc tbf 8003: root refcnt 2 rate 100Mbit burst 4Kb lat 50ms 
+OVS4 eth3: qdisc tbf 8004: root refcnt 2 rate 100Mbit burst 4Kb lat 50ms 
+OVS1 eth4: qdisc tbf 8005: root refcnt 2 rate 20Mbit burst 4Kb lat 50ms 
+OVS2 eth1: qdisc tbf 8006: root refcnt 2 rate 20Mbit burst 4Kb lat 50ms 
+OVS2 eth2: qdisc tbf 8007: root refcnt 2 rate 100Mbit burst 4Kb lat 50ms 
+OVS4 eth4: qdisc tbf 8008: root refcnt 2 rate 100Mbit burst 4Kb lat 50ms 

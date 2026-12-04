@@ -1,0 +1,17 @@
+loading app /opt/sdn-controller/apps/baseline.py
+loading app ryu.controller.ofp_handler
+instantiating app /opt/sdn-controller/apps/baseline.py of ReactiveBaseline
+instantiating app ryu.controller.ofp_handler of OFPHandler
+METRIC switch_connected t=1796076106.967700 dpid=1
+METRIC switch_connected t=1796076106.969608 dpid=3
+METRIC switch_connected t=1796076106.970734 dpid=2
+METRIC switch_connected t=1796076106.973620 dpid=4
+METRIC path_install t=1796076109.060271 src=1 dst=00:00:00:00:00:03 path=1-3-4
+METRIC path_install t=1796076109.064615 src=4 dst=00:00:00:00:00:01 path=4-3-1
+METRIC path_install t=1796076110.124207 src=1 dst=00:00:00:00:00:04 path=1-3-4
+METRIC path_install t=1796076110.129826 src=4 dst=00:00:00:00:00:02 path=4-3-1
+METRIC overhead t=1796076111.142656 packet_in=4 packet_in_arp=0 packet_out=4 flow_mod=24 group_mod=4 port_status=0
+METRIC overhead t=1796076118.575178 packet_in=4 packet_in_arp=0 packet_out=4 flow_mod=24 group_mod=4 port_status=0
+METRIC overhead t=1796076123.577027 packet_in=4 packet_in_arp=0 packet_out=4 flow_mod=24 group_mod=4 port_status=0
+METRIC overhead t=1796076128.579232 packet_in=4 packet_in_arp=0 packet_out=4 flow_mod=24 group_mod=4 port_status=0
+METRIC overhead t=1796076133.580298 packet_in=4 packet_in_arp=0 packet_out=4 flow_mod=24 group_mod=4 port_status=0

@@ -1,0 +1,8 @@
+[ok] OVS1 eth3 -> 100mbit
+[ok] OVS3 eth1 -> 100mbit
+[ok] OVS3 eth2 -> 100mbit
+[ok] OVS4 eth3 -> 100mbit
+[ok] OVS1 eth4 -> 20mbit
+[ok] OVS2 eth1 -> 20mbit
+[ok] OVS2 eth2 -> 100mbit
+[ok] OVS4 eth4 -> 100mbit

@@ -1,0 +1,17 @@
+#!/bin/sh
+# Ganti app Ryu yang aktif tanpa me-restart container.
+#   switch-app              -> tampilkan app aktif & daftar app
+#   switch-app baseline     -> jalankan apps/baseline.py
+APPS=/opt/sdn-controller/apps
+
+if [ -z "$1" ]; then
+    echo "aktif : $(cat "$APPS/ACTIVE" 2>/dev/null)"
+    echo "tersedia:"; ls "$APPS" | sed -n 's/\.py$//p' | sed 's/^/  /'
+    exit 0
+fi
+if [ ! -f "$APPS/$1.py" ]; then
+    echo "app '$1' tidak ada di $APPS"; exit 1
+fi
+echo "$1" > "$APPS/ACTIVE"
+pkill -f ryu-manager || true
+echo "beralih ke $1 (lihat console utama / $APPS/../logs)"

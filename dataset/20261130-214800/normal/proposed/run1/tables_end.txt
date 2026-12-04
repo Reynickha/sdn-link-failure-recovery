@@ -1,0 +1,84 @@
+### OVS1
+OFPST_GROUP_DESC reply (OF1.3) (xid=0x2):
+ group_id=3,type=ff,bucket=watch_port:3,actions=output:3,bucket=watch_port:4,actions=output:4
+ group_id=103,type=ff,bucket=watch_port:3,actions=output:3,bucket=watch_port:4,actions=IN_PORT
+ group_id=4,type=ff,bucket=watch_port:3,actions=output:3,bucket=watch_port:4,actions=output:4
+ group_id=104,type=ff,bucket=watch_port:3,actions=output:3,bucket=watch_port:4,actions=IN_PORT
+OFPST_FLOW reply (OF1.3) (xid=0x2):
+ cookie=0x20, duration=29.488s, table=0, n_packets=0, n_bytes=0, priority=30,in_port=3,dl_dst=00:00:00:00:00:03 actions=output:4
+ cookie=0x20, duration=29.488s, table=0, n_packets=0, n_bytes=0, priority=25,in_port=4,dl_dst=00:00:00:00:00:03 actions=group:103
+ cookie=0x20, duration=29.488s, table=0, n_packets=0, n_bytes=0, priority=30,in_port=3,dl_dst=00:00:00:00:00:04 actions=output:4
+ cookie=0x20, duration=29.487s, table=0, n_packets=0, n_bytes=0, priority=25,in_port=4,dl_dst=00:00:00:00:00:04 actions=group:104
+ cookie=0x20, duration=29.489s, table=0, n_packets=2019, n_bytes=197737, priority=20,dl_dst=00:00:00:00:00:01 actions=output:1
+ cookie=0x20, duration=29.488s, table=0, n_packets=5, n_bytes=434, priority=20,dl_dst=00:00:00:00:00:02 actions=output:2
+ cookie=0x20, duration=29.488s, table=0, n_packets=27019, n_bytes=26246920, priority=20,dl_dst=00:00:00:00:00:03 actions=group:3
+ cookie=0x20, duration=29.488s, table=0, n_packets=5, n_bytes=434, priority=20,dl_dst=00:00:00:00:00:04 actions=group:4
+ cookie=0x0, duration=29.489s, table=0, n_packets=0, n_bytes=0, priority=1,ipv6 actions=drop
+ cookie=0x0, duration=29.489s, table=0, n_packets=0, n_bytes=0, priority=0 actions=CONTROLLER:65535
+### OVS2
+OFPST_GROUP_DESC reply (OF1.3) (xid=0x2):
+ group_id=1,type=ff,bucket=watch_port:2,actions=output:2,bucket=watch_port:1,actions=output:1
+ group_id=101,type=ff,bucket=watch_port:2,actions=output:2,bucket=watch_port:1,actions=IN_PORT
+ group_id=2,type=ff,bucket=watch_port:2,actions=output:2,bucket=watch_port:1,actions=output:1
+ group_id=102,type=ff,bucket=watch_port:2,actions=output:2,bucket=watch_port:1,actions=IN_PORT
+ group_id=103,type=ff,bucket=watch_port:2,actions=output:2,bucket=watch_port:1,actions=IN_PORT
+ group_id=3,type=ff,bucket=watch_port:2,actions=output:2,bucket=watch_port:1,actions=output:1
+ group_id=4,type=ff,bucket=watch_port:2,actions=output:2,bucket=watch_port:1,actions=output:1
+ group_id=104,type=ff,bucket=watch_port:2,actions=output:2,bucket=watch_port:1,actions=IN_PORT
+OFPST_FLOW reply (OF1.3) (xid=0x2):
+ cookie=0x20, duration=29.610s, table=0, n_packets=0, n_bytes=0, priority=30,in_port=2,dl_dst=00:00:00:00:00:01 actions=output:1
+ cookie=0x20, duration=29.609s, table=0, n_packets=0, n_bytes=0, priority=25,in_port=1,dl_dst=00:00:00:00:00:01 actions=group:101
+ cookie=0x20, duration=29.609s, table=0, n_packets=0, n_bytes=0, priority=30,in_port=2,dl_dst=00:00:00:00:00:02 actions=output:1
+ cookie=0x20, duration=29.609s, table=0, n_packets=0, n_bytes=0, priority=25,in_port=1,dl_dst=00:00:00:00:00:02 actions=group:102
+ cookie=0x20, duration=29.609s, table=0, n_packets=0, n_bytes=0, priority=30,in_port=2,dl_dst=00:00:00:00:00:03 actions=output:1
+ cookie=0x20, duration=29.608s, table=0, n_packets=0, n_bytes=0, priority=25,in_port=1,dl_dst=00:00:00:00:00:03 actions=group:103
+ cookie=0x20, duration=29.607s, table=0, n_packets=0, n_bytes=0, priority=30,in_port=2,dl_dst=00:00:00:00:00:04 actions=output:1
+ cookie=0x20, duration=29.607s, table=0, n_packets=0, n_bytes=0, priority=25,in_port=1,dl_dst=00:00:00:00:00:04 actions=group:104
+ cookie=0x20, duration=29.610s, table=0, n_packets=0, n_bytes=0, priority=20,dl_dst=00:00:00:00:00:01 actions=group:1
+ cookie=0x20, duration=29.609s, table=0, n_packets=0, n_bytes=0, priority=20,dl_dst=00:00:00:00:00:02 actions=group:2
+ cookie=0x20, duration=29.609s, table=0, n_packets=0, n_bytes=0, priority=20,dl_dst=00:00:00:00:00:03 actions=group:3
+ cookie=0x20, duration=29.607s, table=0, n_packets=0, n_bytes=0, priority=20,dl_dst=00:00:00:00:00:04 actions=group:4
+ cookie=0x0, duration=29.617s, table=0, n_packets=0, n_bytes=0, priority=1,ipv6 actions=drop
+ cookie=0x0, duration=29.617s, table=0, n_packets=0, n_bytes=0, priority=0 actions=CONTROLLER:65535
+### OVS3
+OFPST_GROUP_DESC reply (OF1.3) (xid=0x2):
+ group_id=101,type=ff,bucket=watch_port:1,actions=output:1,bucket=watch_port:2,actions=IN_PORT
+ group_id=104,type=ff,bucket=watch_port:2,actions=output:2,bucket=watch_port:1,actions=IN_PORT
+ group_id=3,type=ff,bucket=watch_port:2,actions=output:2,bucket=watch_port:1,actions=output:1
+ group_id=103,type=ff,bucket=watch_port:2,actions=output:2,bucket=watch_port:1,actions=IN_PORT
+ group_id=4,type=ff,bucket=watch_port:2,actions=output:2,bucket=watch_port:1,actions=output:1
+ group_id=1,type=ff,bucket=watch_port:1,actions=output:1,bucket=watch_port:2,actions=output:2
+ group_id=2,type=ff,bucket=watch_port:1,actions=output:1,bucket=watch_port:2,actions=output:2
+ group_id=102,type=ff,bucket=watch_port:1,actions=output:1,bucket=watch_port:2,actions=IN_PORT
+OFPST_FLOW reply (OF1.3) (xid=0x2):
+ cookie=0x20, duration=29.783s, table=0, n_packets=0, n_bytes=0, priority=30,in_port=1,dl_dst=00:00:00:00:00:01 actions=output:2
+ cookie=0x20, duration=29.783s, table=0, n_packets=2019, n_bytes=197737, priority=25,in_port=2,dl_dst=00:00:00:00:00:01 actions=group:101
+ cookie=0x20, duration=29.783s, table=0, n_packets=0, n_bytes=0, priority=30,in_port=1,dl_dst=00:00:00:00:00:02 actions=output:2
+ cookie=0x20, duration=29.783s, table=0, n_packets=5, n_bytes=434, priority=25,in_port=2,dl_dst=00:00:00:00:00:02 actions=group:102
+ cookie=0x20, duration=29.783s, table=0, n_packets=0, n_bytes=0, priority=30,in_port=2,dl_dst=00:00:00:00:00:03 actions=output:1
+ cookie=0x20, duration=29.782s, table=0, n_packets=27019, n_bytes=26246920, priority=25,in_port=1,dl_dst=00:00:00:00:00:03 actions=group:103
+ cookie=0x20, duration=29.782s, table=0, n_packets=0, n_bytes=0, priority=30,in_port=2,dl_dst=00:00:00:00:00:04 actions=output:1
+ cookie=0x20, duration=29.782s, table=0, n_packets=5, n_bytes=434, priority=25,in_port=1,dl_dst=00:00:00:00:00:04 actions=group:104
+ cookie=0x20, duration=29.783s, table=0, n_packets=0, n_bytes=0, priority=20,dl_dst=00:00:00:00:00:01 actions=group:1
+ cookie=0x20, duration=29.783s, table=0, n_packets=0, n_bytes=0, priority=20,dl_dst=00:00:00:00:00:02 actions=group:2
+ cookie=0x20, duration=29.783s, table=0, n_packets=0, n_bytes=0, priority=20,dl_dst=00:00:00:00:00:03 actions=group:3
+ cookie=0x20, duration=29.782s, table=0, n_packets=0, n_bytes=0, priority=20,dl_dst=00:00:00:00:00:04 actions=group:4
+ cookie=0x0, duration=29.790s, table=0, n_packets=0, n_bytes=0, priority=1,ipv6 actions=drop
+ cookie=0x0, duration=29.790s, table=0, n_packets=0, n_bytes=0, priority=0 actions=CONTROLLER:65535
+### OVS4
+OFPST_GROUP_DESC reply (OF1.3) (xid=0x2):
+ group_id=1,type=ff,bucket=watch_port:3,actions=output:3,bucket=watch_port:4,actions=output:4
+ group_id=101,type=ff,bucket=watch_port:3,actions=output:3,bucket=watch_port:4,actions=IN_PORT
+ group_id=2,type=ff,bucket=watch_port:3,actions=output:3,bucket=watch_port:4,actions=output:4
+ group_id=102,type=ff,bucket=watch_port:3,actions=output:3,bucket=watch_port:4,actions=IN_PORT
+OFPST_FLOW reply (OF1.3) (xid=0x2):
+ cookie=0x20, duration=29.927s, table=0, n_packets=0, n_bytes=0, priority=30,in_port=3,dl_dst=00:00:00:00:00:01 actions=output:4
+ cookie=0x20, duration=29.926s, table=0, n_packets=0, n_bytes=0, priority=25,in_port=4,dl_dst=00:00:00:00:00:01 actions=group:101
+ cookie=0x20, duration=29.926s, table=0, n_packets=0, n_bytes=0, priority=30,in_port=3,dl_dst=00:00:00:00:00:02 actions=output:4
+ cookie=0x20, duration=29.926s, table=0, n_packets=0, n_bytes=0, priority=25,in_port=4,dl_dst=00:00:00:00:00:02 actions=group:102
+ cookie=0x20, duration=29.927s, table=0, n_packets=2019, n_bytes=197737, priority=20,dl_dst=00:00:00:00:00:01 actions=group:1
+ cookie=0x20, duration=29.926s, table=0, n_packets=5, n_bytes=434, priority=20,dl_dst=00:00:00:00:00:02 actions=group:2
+ cookie=0x20, duration=29.926s, table=0, n_packets=27019, n_bytes=26246920, priority=20,dl_dst=00:00:00:00:00:03 actions=output:1
+ cookie=0x20, duration=29.926s, table=0, n_packets=5, n_bytes=434, priority=20,dl_dst=00:00:00:00:00:04 actions=output:2
+ cookie=0x0, duration=29.934s, table=0, n_packets=0, n_bytes=0, priority=1,ipv6 actions=drop
+ cookie=0x0, duration=29.934s, table=0, n_packets=0, n_bytes=0, priority=0 actions=CONTROLLER:65535

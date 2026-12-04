@@ -1,0 +1,55 @@
+loading app /opt/sdn-controller/apps/proposed.py
+loading app ryu.controller.ofp_handler
+instantiating app /opt/sdn-controller/apps/proposed.py of FastFailoverProposed
+instantiating app ryu.controller.ofp_handler of OFPHandler
+METRIC switch_connected t=1796076999.477128 dpid=2
+METRIC switch_connected t=1796076999.497282 dpid=4
+METRIC switch_connected t=1796076999.506058 dpid=3
+METRIC switch_connected t=1796076999.881070 dpid=1
+METRIC ff_state t=1796076999.883472 reason=initial dpid=1 nexthops=03:3/4,04:3/4
+METRIC ff_state t=1796076999.887153 reason=initial dpid=2 nexthops=01:2/1,02:2/1,03:2/1,04:2/1
+METRIC ff_state t=1796076999.891450 reason=initial dpid=3 nexthops=01:1/2,02:1/2,03:2/1,04:2/1
+METRIC ff_state t=1796076999.893438 reason=initial dpid=4 nexthops=01:3/4,02:3/4
+METRIC ff_install t=1796076999.893599 reason=initial changed=64 calc_ms=12.347
+METRIC install_done t=1796076999.893698 tag=initial dpid=1 ms=12.493
+METRIC install_done t=1796076999.894700 tag=initial dpid=2 ms=13.487
+METRIC install_done t=1796076999.899766 tag=initial dpid=3 ms=18.478
+METRIC install_done t=1796076999.900037 tag=initial dpid=4 ms=18.825
+METRIC overhead t=1796077003.436801 packet_in=0 packet_in_arp=0 packet_out=0 flow_mod=52 group_mod=28 port_status=0
+METRIC overhead t=1796077008.442322 packet_in=0 packet_in_arp=0 packet_out=0 flow_mod=52 group_mod=28 port_status=0
+METRIC port_down t=1796077010.776190 dpid=3 port=1
+METRIC ff_state t=1796077010.777343 reason=reroute dpid=1 nexthops=03:4/-,04:4/-
+METRIC ff_state t=1796077010.781364 reason=reroute dpid=2 nexthops=01:1/-,02:1/-,03:2/-,04:2/-
+METRIC ff_state t=1796077010.784081 reason=reroute dpid=3 nexthops=01:2/-,02:2/-,03:2/-,04:2/-
+METRIC ff_state t=1796077010.784927 reason=reroute dpid=4 nexthops=01:4/-,02:4/-
+METRIC ff_install t=1796077010.784998 reason=reroute changed=48 calc_ms=8.667
+METRIC port_down t=1796077010.785058 dpid=1 port=3
+METRIC ff_state t=1796077010.786210 reason=reroute dpid=1 nexthops=03:4/-,04:4/-
+METRIC ff_state t=1796077010.787307 reason=reroute dpid=2 nexthops=01:1/-,02:1/-,03:2/-,04:2/-
+METRIC ff_state t=1796077010.787966 reason=reroute dpid=3 nexthops=01:2/-,02:2/-,03:2/-,04:2/-
+METRIC ff_state t=1796077010.789012 reason=reroute dpid=4 nexthops=01:4/-,02:4/-
+METRIC ff_install t=1796077010.789646 reason=reroute changed=0 calc_ms=3.621
+METRIC install_done t=1796077010.789898 tag=reroute dpid=1 ms=13.713
+METRIC install_done t=1796077010.791606 tag=reroute dpid=2 ms=15.420
+METRIC install_done t=1796077010.792520 tag=reroute dpid=3 ms=16.335
+METRIC install_done t=1796077010.793813 tag=reroute dpid=4 ms=17.628
+METRIC overhead t=1796077013.446132 packet_in=0 packet_in_arp=0 packet_out=0 flow_mod=76 group_mod=52 port_status=4
+METRIC overhead t=1796077018.451310 packet_in=0 packet_in_arp=0 packet_out=0 flow_mod=76 group_mod=52 port_status=4
+METRIC port_up t=1796077018.473862 dpid=3 port=1
+METRIC ff_state t=1796077018.474198 reason=link_up dpid=1 nexthops=03:4/-,04:4/-
+METRIC ff_state t=1796077018.474436 reason=link_up dpid=2 nexthops=01:1/-,02:1/-,03:2/-,04:2/-
+METRIC ff_state t=1796077018.474658 reason=link_up dpid=3 nexthops=01:2/-,02:2/-,03:2/-,04:2/-
+METRIC ff_state t=1796077018.474814 reason=link_up dpid=4 nexthops=01:4/-,02:4/-
+METRIC ff_install t=1796077018.474876 reason=link_up changed=0 calc_ms=0.824
+METRIC port_up t=1796077018.474956 dpid=1 port=3
+METRIC ff_state t=1796077018.475932 reason=link_up dpid=1 nexthops=03:3/4,04:3/4
+METRIC ff_state t=1796077018.478337 reason=link_up dpid=2 nexthops=01:2/1,02:2/1,03:2/1,04:2/1
+METRIC ff_state t=1796077018.482171 reason=link_up dpid=3 nexthops=01:1/2,02:1/2,03:2/1,04:2/1
+METRIC ff_state t=1796077018.483263 reason=link_up dpid=4 nexthops=01:3/4,02:3/4
+METRIC ff_install t=1796077018.483387 reason=link_up changed=48 calc_ms=8.253
+METRIC install_done t=1796077018.483601 tag=link_up dpid=1 ms=8.646
+METRIC install_done t=1796077018.485321 tag=link_up dpid=2 ms=10.366
+METRIC install_done t=1796077018.486810 tag=link_up dpid=4 ms=11.855
+METRIC install_done t=1796077018.487270 tag=link_up dpid=3 ms=12.317
+METRIC overhead t=1796077023.458543 packet_in=0 packet_in_arp=0 packet_out=0 flow_mod=100 group_mod=76 port_status=6
+METRIC overhead t=1796077028.464353 packet_in=0 packet_in_arp=0 packet_out=0 flow_mod=100 group_mod=76 port_status=6

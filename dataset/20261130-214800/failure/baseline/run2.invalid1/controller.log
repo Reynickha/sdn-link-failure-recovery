@@ -1,0 +1,92 @@
+loading app /opt/sdn-controller/apps/baseline.py
+loading app ryu.controller.ofp_handler
+instantiating app /opt/sdn-controller/apps/baseline.py of ReactiveBaseline
+instantiating app ryu.controller.ofp_handler of OFPHandler
+METRIC switch_connected t=1796075854.683151 dpid=2
+METRIC switch_connected t=1796075854.685192 dpid=3
+METRIC switch_connected t=1796075854.690443 dpid=1
+METRIC switch_connected t=1796075854.699950 dpid=4
+METRIC path_install t=1796075857.540483 src=1 dst=00:00:00:00:00:03 path=1-3-4
+METRIC path_install t=1796075857.542827 src=4 dst=00:00:00:00:00:03 path=4
+METRIC path_install t=1796075857.545693 src=4 dst=00:00:00:00:00:01 path=4-3-1
+METRIC overhead t=1796075858.461108 packet_in=3 packet_in_arp=0 packet_out=3 flow_mod=19 group_mod=4 port_status=0
+METRIC path_install t=1796075858.587160 src=1 dst=00:00:00:00:00:04 path=1-3-4
+METRIC path_install t=1796075858.592199 src=4 dst=00:00:00:00:00:02 path=4-3-1
+METRIC overhead t=1796075863.462753 packet_in=5 packet_in_arp=0 packet_out=5 flow_mod=25 group_mod=4 port_status=0
+METRIC port_down t=1796075868.243832 dpid=3 port=1
+METRIC install_done t=1796075868.247507 tag=flush_dead_port dpid=3 ms=3.676
+METRIC path_install t=1796075868.250139 src=3 dst=00:00:00:00:00:02 path=3-4-2-1
+METRIC port_down t=1796075868.253139 dpid=1 port=3
+METRIC install_done t=1796075868.257385 tag=flush_dead_port dpid=1 ms=4.240
+METRIC path_install t=1796075868.262118 src=1 dst=00:00:00:00:00:04 path=1-2-4
+METRIC path_install t=1796075868.262820 src=1 dst=00:00:00:00:00:03 path=1-2-4
+METRIC path_install t=1796075868.263308 src=1 dst=00:00:00:00:00:03 path=1-2-4
+METRIC path_install t=1796075868.263880 src=1 dst=00:00:00:00:00:03 path=1-2-4
+METRIC path_install t=1796075868.265002 src=1 dst=00:00:00:00:00:03 path=1-2-4
+METRIC path_install t=1796075868.265451 src=1 dst=00:00:00:00:00:03 path=1-2-4
+METRIC path_install t=1796075868.267054 src=1 dst=00:00:00:00:00:03 path=1-2-4
+METRIC path_install t=1796075868.269197 src=1 dst=00:00:00:00:00:03 path=1-2-4
+METRIC path_install t=1796075868.273957 src=1 dst=00:00:00:00:00:03 path=1-2-4
+METRIC path_install t=1796075868.278357 src=1 dst=00:00:00:00:00:03 path=1-2-4
+METRIC path_install t=1796075868.279652 src=1 dst=00:00:00:00:00:03 path=1-2-4
+METRIC path_install t=1796075868.284937 src=1 dst=00:00:00:00:00:03 path=1-2-4
+METRIC path_install t=1796075868.288711 src=1 dst=00:00:00:00:00:03 path=1-2-4
+METRIC path_install t=1796075868.290753 src=1 dst=00:00:00:00:00:03 path=1-2-4
+METRIC path_install t=1796075868.291301 src=2 dst=00:00:00:00:00:04 path=2-4
+METRIC path_install t=1796075868.294172 src=2 dst=00:00:00:00:00:03 path=2-4
+METRIC path_install t=1796075868.294998 src=2 dst=00:00:00:00:00:03 path=2-4
+METRIC path_install t=1796075868.295691 src=2 dst=00:00:00:00:00:03 path=2-4
+METRIC path_install t=1796075868.296101 src=2 dst=00:00:00:00:00:03 path=2-4
+METRIC path_install t=1796075868.297500 src=2 dst=00:00:00:00:00:03 path=2-4
+METRIC path_install t=1796075868.299462 src=2 dst=00:00:00:00:00:03 path=2-4
+METRIC path_install t=1796075868.300215 src=2 dst=00:00:00:00:00:03 path=2-4
+METRIC path_install t=1796075868.301745 src=3 dst=00:00:00:00:00:01 path=3-4-2-1
+METRIC path_install t=1796075868.304379 src=3 dst=00:00:00:00:00:01 path=3-4-2-1
+METRIC path_install t=1796075868.305826 src=3 dst=00:00:00:00:00:01 path=3-4-2-1
+METRIC path_install t=1796075868.309020 src=3 dst=00:00:00:00:00:01 path=3-4-2-1
+METRIC overhead t=1796075871.020147 packet_in=32 packet_in_arp=0 packet_out=32 flow_mod=105 group_mod=4 port_status=4
+METRIC overhead t=1796075876.024664 packet_in=32 packet_in_arp=0 packet_out=32 flow_mod=105 group_mod=4 port_status=4
+METRIC port_up t=1796075876.066198 dpid=1 port=3
+METRIC port_up t=1796075876.066909 dpid=3 port=1
+METRIC install_done t=1796075876.068701 tag=reoptimize dpid=1 ms=2.512
+METRIC install_done t=1796075876.068759 tag=reoptimize dpid=1 ms=1.855
+METRIC install_done t=1796075876.069563 tag=reoptimize dpid=2 ms=3.374
+METRIC install_done t=1796075876.069618 tag=reoptimize dpid=3 ms=3.430
+METRIC install_done t=1796075876.069656 tag=reoptimize dpid=3 ms=2.748
+METRIC install_done t=1796075876.069868 tag=reoptimize dpid=2 ms=2.960
+METRIC install_done t=1796075876.069929 tag=reoptimize dpid=4 ms=3.742
+METRIC install_done t=1796075876.069967 tag=reoptimize dpid=4 ms=3.063
+METRIC path_install t=1796075876.070913 src=2 dst=00:00:00:00:00:03 path=2-4
+METRIC path_install t=1796075876.072577 src=1 dst=00:00:00:00:00:03 path=1-3-4
+METRIC path_install t=1796075876.074088 src=2 dst=00:00:00:00:00:03 path=2-4
+METRIC path_install t=1796075876.074639 src=2 dst=00:00:00:00:00:03 path=2-4
+METRIC path_install t=1796075876.078859 src=4 dst=00:00:00:00:00:01 path=4-3-1
+METRIC path_install t=1796075876.080833 src=4 dst=00:00:00:00:00:02 path=4-3-1
+METRIC path_install t=1796075876.081519 src=4 dst=00:00:00:00:00:03 path=4
+METRIC path_install t=1796075876.083219 src=1 dst=00:00:00:00:00:03 path=1-3-4
+METRIC path_install t=1796075876.087472 src=1 dst=00:00:00:00:00:03 path=1-3-4
+METRIC path_install t=1796075876.100388 src=1 dst=00:00:00:00:00:03 path=1-3-4
+METRIC path_install t=1796075876.101850 src=1 dst=00:00:00:00:00:03 path=1-3-4
+METRIC path_install t=1796075876.102646 src=1 dst=00:00:00:00:00:03 path=1-3-4
+METRIC path_install t=1796075876.103539 src=1 dst=00:00:00:00:00:03 path=1-3-4
+METRIC path_install t=1796075876.104165 src=2 dst=00:00:00:00:00:03 path=2-4
+METRIC path_install t=1796075876.107688 src=1 dst=00:00:00:00:00:03 path=1-3-4
+METRIC path_install t=1796075876.113561 src=1 dst=00:00:00:00:00:03 path=1-3-4
+METRIC path_install t=1796075876.118684 src=1 dst=00:00:00:00:00:03 path=1-3-4
+METRIC path_install t=1796075876.120528 src=1 dst=00:00:00:00:00:03 path=1-3-4
+METRIC path_install t=1796075876.121498 src=1 dst=00:00:00:00:00:03 path=1-3-4
+METRIC path_install t=1796075876.122275 src=1 dst=00:00:00:00:00:03 path=1-3-4
+METRIC path_install t=1796075876.123250 src=1 dst=00:00:00:00:00:03 path=1-3-4
+METRIC path_install t=1796075876.132299 src=1 dst=00:00:00:00:00:03 path=1-3-4
+METRIC path_install t=1796075876.137690 src=4 dst=00:00:00:00:00:02 path=4-3-1
+METRIC path_install t=1796075876.146112 src=4 dst=00:00:00:00:00:02 path=4-3-1
+METRIC path_install t=1796075876.151462 src=3 dst=00:00:00:00:00:01 path=3-1
+METRIC path_install t=1796075876.157041 src=3 dst=00:00:00:00:00:02 path=3-1
+METRIC path_install t=1796075876.161029 src=1 dst=00:00:00:00:00:04 path=1-3-4
+METRIC path_install t=1796075876.168442 src=1 dst=00:00:00:00:00:04 path=1-3-4
+METRIC path_install t=1796075876.179816 src=1 dst=00:00:00:00:00:04 path=1-3-4
+METRIC path_install t=1796075876.185118 src=1 dst=00:00:00:00:00:04 path=1-3-4
+METRIC path_install t=1796075876.186809 src=1 dst=00:00:00:00:00:04 path=1-3-4
+METRIC path_install t=1796075876.188046 src=1 dst=00:00:00:00:00:04 path=1-3-4
+METRIC overhead t=1796075881.029482 packet_in=64 packet_in_arp=0 packet_out=64 flow_mod=201 group_mod=4 port_status=6
+METRIC overhead t=1796075886.035574 packet_in=64 packet_in_arp=0 packet_out=64 flow_mod=201 group_mod=4 port_status=6

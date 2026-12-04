@@ -1,0 +1,36 @@
+### OVS1
+OFPST_GROUP_DESC reply (OF1.3) (xid=0x2):
+OFPST_FLOW reply (OF1.3) (xid=0x2):
+ cookie=0x10, duration=3.185s, table=0, n_packets=795, n_bytes=77854, idle_timeout=10, priority=10,dl_dst=00:00:00:00:00:02 actions=output:2
+ cookie=0x10, duration=3.173s, table=0, n_packets=300, n_bytes=29344, idle_timeout=10, priority=10,dl_dst=00:00:00:00:00:04 actions=output:4
+ cookie=0x10, duration=3.142s, table=0, n_packets=4125, n_bytes=4015994, idle_timeout=10, priority=10,dl_dst=00:00:00:00:00:03 actions=output:4
+ cookie=0x10, duration=3.127s, table=0, n_packets=790, n_bytes=77156, idle_timeout=10, priority=10,dl_dst=00:00:00:00:00:01 actions=output:1
+ cookie=0x0, duration=14.197s, table=0, n_packets=0, n_bytes=0, priority=1,ipv6 actions=drop
+ cookie=0x0, duration=14.197s, table=0, n_packets=8, n_bytes=6448, priority=0 actions=CONTROLLER:65535
+### OVS2
+OFPST_GROUP_DESC reply (OF1.3) (xid=0x2):
+OFPST_FLOW reply (OF1.3) (xid=0x2):
+ cookie=0x10, duration=3.390s, table=0, n_packets=301, n_bytes=29442, idle_timeout=10, priority=10,dl_dst=00:00:00:00:00:02 actions=output:1
+ cookie=0x10, duration=3.346s, table=0, n_packets=300, n_bytes=29344, idle_timeout=10, priority=10,dl_dst=00:00:00:00:00:04 actions=output:2
+ cookie=0x10, duration=3.337s, table=0, n_packets=4127, n_bytes=4018078, idle_timeout=10, priority=10,dl_dst=00:00:00:00:00:03 actions=output:2
+ cookie=0x10, duration=3.332s, table=0, n_packets=295, n_bytes=28910, idle_timeout=10, priority=10,dl_dst=00:00:00:00:00:01 actions=output:1
+ cookie=0x0, duration=14.410s, table=0, n_packets=0, n_bytes=0, priority=1,ipv6 actions=drop
+ cookie=0x0, duration=14.410s, table=0, n_packets=2, n_bytes=1140, priority=0 actions=CONTROLLER:65535
+### OVS3
+OFPST_GROUP_DESC reply (OF1.3) (xid=0x2):
+OFPST_FLOW reply (OF1.3) (xid=0x2):
+ cookie=0x10, duration=11.737s, table=0, n_packets=6627, n_bytes=6437970, idle_timeout=10, priority=10,dl_dst=00:00:00:00:00:03 actions=output:2
+ cookie=0x10, duration=10.691s, table=0, n_packets=494, n_bytes=48412, idle_timeout=10, priority=10,dl_dst=00:00:00:00:00:04 actions=output:2
+ cookie=0x10, duration=3.579s, table=0, n_packets=0, n_bytes=0, idle_timeout=10, priority=10,dl_dst=00:00:00:00:00:02 actions=output:2
+ cookie=0x10, duration=3.517s, table=0, n_packets=4, n_bytes=392, idle_timeout=10, priority=10,dl_dst=00:00:00:00:00:01 actions=output:2
+ cookie=0x0, duration=14.593s, table=0, n_packets=0, n_bytes=0, priority=1,ipv6 actions=drop
+ cookie=0x0, duration=14.593s, table=0, n_packets=1, n_bytes=98, priority=0 actions=CONTROLLER:65535
+### OVS4
+OFPST_GROUP_DESC reply (OF1.3) (xid=0x2):
+OFPST_FLOW reply (OF1.3) (xid=0x2):
+ cookie=0x10, duration=3.771s, table=0, n_packets=845, n_bytes=82754, idle_timeout=10, priority=10,dl_dst=00:00:00:00:00:02 actions=output:4
+ cookie=0x10, duration=3.721s, table=0, n_packets=844, n_bytes=82656, idle_timeout=10, priority=10,dl_dst=00:00:00:00:00:04 actions=output:2
+ cookie=0x10, duration=3.715s, table=0, n_packets=11431, n_bytes=11116170, idle_timeout=10, priority=10,dl_dst=00:00:00:00:00:03 actions=output:1
+ cookie=0x10, duration=3.711s, table=0, n_packets=842, n_bytes=82252, idle_timeout=10, priority=10,dl_dst=00:00:00:00:00:01 actions=output:4
+ cookie=0x0, duration=14.770s, table=0, n_packets=0, n_bytes=0, priority=1,ipv6 actions=drop
+ cookie=0x0, duration=14.772s, table=0, n_packets=3, n_bytes=294, priority=0 actions=CONTROLLER:65535

@@ -1,0 +1,19 @@
+loading app /opt/sdn-controller/apps/baseline.py
+loading app ryu.controller.ofp_handler
+instantiating app /opt/sdn-controller/apps/baseline.py of ReactiveBaseline
+instantiating app ryu.controller.ofp_handler of OFPHandler
+METRIC switch_connected t=1796075748.308564 dpid=2
+METRIC switch_connected t=1796075748.404027 dpid=3
+METRIC switch_connected t=1796075748.410155 dpid=4
+METRIC switch_connected t=1796075748.420466 dpid=1
+METRIC path_install t=1796075751.290474 src=1 dst=00:00:00:00:00:03 path=1-3-4
+METRIC path_install t=1796075751.297028 src=4 dst=00:00:00:00:00:01 path=4-3-1
+METRIC path_install t=1796075752.337491 src=1 dst=00:00:00:00:00:04 path=1-3-4
+METRIC path_install t=1796075752.341671 src=4 dst=00:00:00:00:00:04 path=4
+METRIC path_install t=1796075752.347013 src=4 dst=00:00:00:00:00:02 path=4-3-1
+METRIC path_install t=1796075752.350424 src=3 dst=00:00:00:00:00:02 path=3-1
+METRIC overhead t=1796075752.456090 packet_in=6 packet_in_arp=0 packet_out=6 flow_mod=27 group_mod=4 port_status=0
+METRIC overhead t=1796075757.457018 packet_in=6 packet_in_arp=0 packet_out=6 flow_mod=27 group_mod=4 port_status=0
+METRIC overhead t=1796075762.459180 packet_in=6 packet_in_arp=0 packet_out=6 flow_mod=27 group_mod=4 port_status=0
+METRIC overhead t=1796075767.461341 packet_in=6 packet_in_arp=0 packet_out=6 flow_mod=27 group_mod=4 port_status=0
+METRIC overhead t=1796075772.462071 packet_in=6 packet_in_arp=0 packet_out=6 flow_mod=27 group_mod=4 port_status=0

@@ -1,0 +1,14 @@
+# Dikumpulkan terpisah, tidak masuk repositori
+proposal/
+paper/
+presentation/
+video/
+*.mp4
+*.mkv
+*.mov
+*.avi
+
+# Python & Office
+__pycache__/
+*.pyc
+~$*

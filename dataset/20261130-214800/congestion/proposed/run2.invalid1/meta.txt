@@ -1,0 +1,9 @@
+scenario=congestion
+method=proposed
+rep=2
+t_start=1796075788.936108634
+duration=20
+udp_rate=10M
+udp_len=1000
+ping_interval=0.01
+fail_link=OVS1:eth3 OVS3:eth1
